@@ -34,19 +34,14 @@
 ## Most Significant Accomplishments
 Listed in chronological order from newest to oldest:
 - The recommendation framework described above
-- Develop anonymizing application to redact Private Health Information (PHI) following Safe Harbor method from EDI records, pulled from AWS S3 buckets, local file system, or a combination of the two
 - Guide full reconfiguration and upgrade of ActiveMQ broker architecture, including network failover and load balancing, optimizing internal Camel routes, and mentoring SRE in expected broker behavior
 - Architected complete ESB product with zero message loss, asynchronous auditing and process tracking, and *nix script to automate configurable installation of the ESB, JDK, firewall rules, etc.
 - Technical Lead/Architect for XSLT Service Engine, a JBI component to deploy XSL stylesheets as web service endpoints, including stackable Java libraries to facilitate the building of JBI components
 - Lead on Demand Aggregation, an enterprise application to centralize procurement of perishable products, including integration with legacy mainframe systems, batch processes, and web services. (ROI: $10b / 6yrs)
 
 ## Languages
-- Java
-- Kotlin
-- Typescript/Node
-- Scala
-- Perl
+- Java, Kotlin, Typescript/Node, Scala, Perl
 
 ## Education
-B.S. Cognitive Science, Specialization in Computing, University of California, Los Angeles
-Sun Certified Java Programmer, 2002
+- B.S. Cognitive Science, Specialization in Computing, UCLA
+- Sun Certified Java Programmer, 2002
