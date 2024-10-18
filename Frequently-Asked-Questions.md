@@ -1,3 +1,18 @@
+Table of Contents
+=================
+
+* [Tell us about yourself](#tell-us-about-yourself)
+* [Which tech stack are you most comfortable?](#which-tech-stack-are-you-most-comfortable)
+* [Which languages and platforms have you worked with?](#which-languages-and-platforms-have-you-worked-with)
+* [Why would you be a great cultural fit?](#why-would-you-be-a-great-cultural-fit)
+* [What is your greatest strength?](#what-is-your-greatest-strength)
+* [What is your greatest weakness?](#what-is-your-greatest-weakness)
+* [Tell me about a time you were successful on a team.](#tell-me-about-a-time-you-were-successful-on-a-team)
+* [Describe your most challenging project](#describe-your-most-challenging-project)
+* [Why so many jobs?](#why-so-many-jobs)
+* [What is a good fit?](#what-is-a-good-fit)
+* [Am I job-hopper?](#am-i-job-hopper)
+
 # Tell us about yourself
 Software engineer for ~25 years, full stack but primarily back-end, specializing in reusability and enterprise architecture. Experienced in creating, maintaining, and extending 24/7 service applications as well as system integration and internally focused software efforts. Especially interested in writing and designing code that makes a positive impact in people’s lives.
 I have experience with green field development and extending software products through multiple releases. My primary focus is on maintainability, specifically how it affects runtime performance and developer velocity. Fixing bugs is usually the fastest way for me to come up to speed on a new system.
