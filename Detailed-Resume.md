@@ -154,6 +154,7 @@ Veteran software engineer with extensive experience building enterprise applicat
 * Frameworks: 
   * Spring + Spring Boot
   * Apache [Camel, ActiveMQ, FOP]
+  * React, Angular, JavaServer Faces (JSF), Swing
 * Databases:
   * SQL: PostgresSql, MySql, DB2, Informix
   * NoSQL: MongoDB, Monstor (eBay internal), Redis, Cassandra
