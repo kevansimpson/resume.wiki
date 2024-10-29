@@ -12,6 +12,7 @@ Table of Contents
 * [Why so many jobs?](#why-so-many-jobs)
 * [What is a good fit?](#what-is-a-good-fit)
 * [Am I job-hopper?](#am-i-job-hopper)
+* [Can you explain your employment gap?](#can-you-explain-your-employment-gap)
 
 # Tell us about yourself
 Software engineer for ~25 years, full stack but primarily back-end, specializing in reusability and enterprise architecture. Experienced in creating, maintaining, and extending 24/7 service applications as well as system integration and internally focused software efforts. Especially interested in writing and designing code that makes a positive impact in people’s lives.
@@ -22,9 +23,9 @@ The one in front of me. The bulk of my experience is with Java, but I've worked 
 
 # Which languages and platforms have you worked with?
 Quite a few, though I’m strongest in Java/Kotlin.
-Languages: Java, Kotlin, NodeJS/Typescript, Scala, Golang, Ruby, Python, Perl
-Platforms: Spring+Boot, AWS, Kubernetes, Enterprise Service Bus (ESB), J2EE/JBoss, SOAP
-Databases: MySQL, PostgreSql, MongoDB, DynamoDB, Oracle, DB2, Snowflake, Neo4j, Cassandra
+* Languages: Java, Kotlin, NodeJS/Typescript, Scala, Golang, Ruby, Python, Perl
+* Platforms: Spring+Boot, AWS, Kubernetes, Enterprise Service Bus (ESB), J2EE/JBoss, SOAP
+* Databases: MySQL, PostgreSql, MongoDB, DynamoDB, Oracle, DB2, Snowflake, Neo4j, Cassandra
 
 # Why would you be a great cultural fit?
 I’m a good cultural fit because my approach is centered on empathy. I care about doing quality work because I care about the people around me, our customers, and the organization. Having worked in the industry for as long as I have, I’ve experienced all kinds of people and cultures and pride myself on being flexible and adapting to my surroundings without sacrificing quality of work or my sense of humor. I’ve learned the most important aspect of communication AND software development is listening: to your customers, to the code, to your peers. And while I take the work seriously, I try not to take myself too seriously because building software should be fun.
@@ -54,3 +55,9 @@ There are several criteria which determine whether a company is a good fit for m
 
 # Am I job-hopper?
 Definitely not. I like to settle in as much as possible but sometimes that hasn't been an option (see above). The first decade of my career (4+ years at Safeway, 5+ years at Sun) are more indicative of the career I'm seeking.
+
+# Can you explain your employment gap?
+* 2011: Bought my first house, got married, and no one would hire me until after I got back from my honeymoon in early 2012.
+* 2017: Lost a job I liked, then two weeks later my cat died unexpectedly. I took some time to recover.
+* 2023: Chose to spend time with my cancer-stricken dog instead of being unhappy at work.
+* 2024: Contract wrapped up and the job market is flooded.
