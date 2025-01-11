@@ -7,4 +7,5 @@ Depending on how much reading you're interested in, I've prepared several versio
 - [Detailed Resume](Detailed-Resume)
 - [PDF Resume](https://github.com/kevansimpson/resume/blob/main/Kevan%20Simpson%20-%20Resume%202024.pdf)
 
-More info coming!
+### For Fun
+[Advent of Code](https://github.com/kevansimpson/resume/wiki/Advent-of-Code)
