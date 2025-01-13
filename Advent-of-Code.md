@@ -13,8 +13,10 @@ Solution comparisons by year and language:
 [2015](#2015) - [2016](#2016) - [2018](#2018) - [2019](#2019) - [2022](#2022) - [2023](#2023) - [2024](#2024)
 
 ### 2015
+<details>
+  <summary>Java + Kotlin + Ruby + Typescript + Golang</summary>
 
-| Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Ruby                                                                          | NodeJS                                                                                | Golang                                                                           |
+| Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Ruby                                                                          | Typescript                                                                            | Golang                                                                           |
 |-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
 | [Day01](https://adventofcode.com/2015/day/1)  | [Day01](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2015/Day01.java) | [Day01](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2015/Day01.kt) | [Day01](https://github.com/kevansimpson/aoc2015ruby/blob/master/lib/day01.rb) | [Day01](https://github.com/kevansimpson/advent-of-node/blob/master/src/2015/day01.ts) | [Day01](https://github.com/kevansimpson/adventgo/blob/main/pkg/aoc2015/day01.go) |
 | [Day02](https://adventofcode.com/2015/day/2)  | [Day02](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2015/Day02.java) | [Day02](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2015/Day02.kt) | [Day02](https://github.com/kevansimpson/aoc2015ruby/blob/master/lib/day02.rb) | [Day02](https://github.com/kevansimpson/advent-of-node/blob/master/src/2015/day02.ts) | [Day02](https://github.com/kevansimpson/adventgo/blob/main/pkg/aoc2015/day02.go) |
@@ -44,7 +46,11 @@ Solution comparisons by year and language:
 
 [Back to top](#comparisons)
 
+</details>
+
 ### 2016
+<details>
+  <summary>Java + Kotlin + Golang</summary>
 
 | Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Golang                                                                           |
 |-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
@@ -73,9 +79,13 @@ Solution comparisons by year and language:
 
 [Back to top](#comparisons)
 
-### 2018
+</details>
 
-| Description                                   | Java                                                                                                                | Kotlin                                                                                                             | NodeJS                                                                                |
+### 2018
+<details>
+  <summary>Java + Kotlin + Typescript</summary>
+
+| Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Typescript                                                                            |
 |-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | [Day01](https://adventofcode.com/2018/day/1)  | [Day01](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2018/Day01.java) | [Day01](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2018/Day01.kt) | [Day01](https://github.com/kevansimpson/advent-of-node/blob/master/src/2018/day01.ts) |
 | [Day02](https://adventofcode.com/2018/day/2)  | [Day02](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2018/Day02.java) | [Day02](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2018/Day02.kt) | [Day02](https://github.com/kevansimpson/advent-of-node/blob/master/src/2018/day02.ts) |
@@ -91,7 +101,11 @@ Solution comparisons by year and language:
 
 [Back to top](#comparisons)
 
+</details>
+
 ### 2019
+<details>
+  <summary>Java + Kotlin + Golang</summary>
 
 | Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Golang                                                                           |
 |-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
@@ -107,8 +121,11 @@ Solution comparisons by year and language:
 | [Day10](https://adventofcode.com/2019/day/10) | [Day10](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2019/Day10.java) | [Day10](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2019/Day10.kt) | [Day10](https://github.com/kevansimpson/adventgo/blob/main/pkg/aoc2016/day10.go) |
 
 [Back to top](#comparisons)
+</details>
 
 ### 2022
+<details>
+  <summary>Java + Kotlin</summary>
 
 | Description                                   | Java                                                                                                                | Kotlin                                                                                                             |
 |-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
@@ -131,8 +148,11 @@ Solution comparisons by year and language:
 | [Day17](https://adventofcode.com/2022/day/17) | [Day17](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2022/Day17.java) | [Day17](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2022/Day17.kt) |
 
 [Back to top](#comparisons)
+</details>
 
 ### 2023
+<details>
+  <summary>Java + Kotlin</summary>
 
 | Description                                  | Java                                                                                                                | Kotlin                                                                                                                     |
 |----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
@@ -145,10 +165,13 @@ Solution comparisons by year and language:
 | [Day07](https://adventofcode.com/2023/day/7) | [Day07](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2023/Day07.java) | [Day07](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2023/Day07.kt)         |
 
 [Back to top](#comparisons)
+</details>
 
 ### 2024
+<details>
+  <summary>Java + Kotlin + Typescript</summary>
 
-| Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Typescript/NodeJS                                                                     |
+| Description                                   | Java                                                                                                                | Kotlin                                                                                                             | Typescript                                                                            |
 |-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | [Day01](https://adventofcode.com/2024/day/1)  | [Day01](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2024/Day01.java) | [Day01](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2024/Day01.kt) | [Day01](https://github.com/kevansimpson/advent-of-node/blob/master/src/2024/day01.ts) |
 | [Day02](https://adventofcode.com/2024/day/2)  | [Day02](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2024/Day02.java) | [Day02](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2024/Day02.kt) | [Day02](https://github.com/kevansimpson/advent-of-node/blob/master/src/2024/day02.ts) |
@@ -177,6 +200,7 @@ Solution comparisons by year and language:
 | [Day25](https://adventofcode.com/2024/day/25) | [Day25](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2024/Day25.java) | [Day25](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2024/Day25.kt) | [Day25](https://github.com/kevansimpson/advent-of-node/blob/master/src/2024/day25.ts) |
 
 [Back to top](#comparisons)
+</details>
 
 ## Sans Comparison
 The following three years, I only implemented solutions in one language, with one exception: 2017 was originally done in Ruby, but I used a repository at work and then lost access.
