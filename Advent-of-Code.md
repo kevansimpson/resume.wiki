@@ -76,6 +76,7 @@ Solution comparisons by year and language:
 | [Day20](https://adventofcode.com/2016/day/20) | [Day20](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2016/Day20.java) | [Day20](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2016/Day20.kt) | n/a                                                                              | 
 | [Day21](https://adventofcode.com/2016/day/21) | [Day21](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2016/Day21.java) | [Day21](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2016/Day21.kt) | n/a                                                                              | 
 | [Day22](https://adventofcode.com/2016/day/22) | [Day22](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2016/Day22.java) | [Day22](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2016/Day22.kt) | n/a                                                                              | 
+| [Day23](https://adventofcode.com/2016/day/23) | [Day23](https://github.com/kevansimpson/advent-of-code/blob/main/src/main/java/org/base/advent/code2016/Day23.java) | [Day23](https://github.com/kevansimpson/advent-of-kotlin/blob/main/src/main/kotlin/org/base/advent/k2016/Day23.kt) | n/a                                                                              | 
 
 [Back to top](#comparisons)
 
