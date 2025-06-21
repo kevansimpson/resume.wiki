@@ -9,6 +9,17 @@ Veteran software engineer with extensive experience building enterprise applicat
 
 ### Work History
 <details>
+  <summary>Senior Software Engineer @ <a href="https://apexfintechsolutions.com/">Apex Fintech Solutions</a></summary>
+
+* Dates: Jan. 2025 - present
+* Accomplishments:
+  * Develop trading platform focusing on trade execution, responsible for 28 Java microservices in GCP Kubernetes with Kafka and Terraform
+  * Create GCP Datastream for Asset Trading Configuration (ATC)
+  * Migrate services to new promotion framework + update Kubernetes manifests and rewrite Python deployment script
+
+</details>
+
+<details>
   <summary>Software Development Engineer @ <a href="https://www.bluecrewjobs.com/">BlueCrew</a></summary>
 
 * Dates: Oct. 2023 - May 2024
