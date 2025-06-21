@@ -164,13 +164,14 @@ Veteran software engineer with extensive experience building enterprise applicat
   * Personal: Golang, Python, Ruby
 * Frameworks: 
   * Spring + Spring Boot
-  * Apache [Camel, ActiveMQ, FOP]
+  * Apache [Kafka, Camel, ActiveMQ, FOP]
   * React, Angular, JavaServer Faces (JSF), Swing
+  * Maven, Gradle, Bazel
 * Databases:
   * SQL: PostgresSql, MySql, DB2, Informix
   * NoSQL: MongoDB, Monstor (eBay internal), Redis, Cassandra
 * Architectures:
-  * Microservices
+  * Microservices (REST/JSON, gRPC/ProtoBuf, SOAP/XML)
   * Enterprise Service Bus (ESB)
   * Web services + applications
   * Rich Client
@@ -178,6 +179,7 @@ Veteran software engineer with extensive experience building enterprise applicat
   * AWS [EC2, Lambda, S3, CDK, Cognito, API Gateway]
   * Kubernetes
   * Terraform
+  * GCP [CloudSQL, IAM, Datastream]
 
 ### Education
 * B.S. Cognitive Science, Specialization in Computing, University of California, Los Angeles
