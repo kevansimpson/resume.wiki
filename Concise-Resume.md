@@ -7,6 +7,7 @@
 ## Work History
 | Title                                           | Company                 | Location      | Dates                 |
 |-------------------------------------------------|-------------------------|---------------|-----------------------|
+| Senior Software Engineer                        | Apex Fintech Solutions  | Portland, OR  | Jan. 2025 - present   |
 | Software Development Engineer                   | BlueCrew                | Portland, OR  | Oct. 2023 - May 2024  |
 | MTS (Master Technical Skills) Software Engineer | eBay                    | Portland, OR  | May 2020 - May 2023   |
 | Full Stack Engineer                             | Azlo                    | Portland, OR  | Apr. 2019 - May 2020  |
@@ -23,6 +24,7 @@
 2. 2009-10 worked in Santa Clara, CA
 
 ## Recent Accomplishments
+- Migrate 20+ services to new promotion framework + update Kubernetes manifests and rewrite Python deployment script
 - Lead engineer on Timestamp Audit Trail, creating new Kotlin/Spring Boot endpoint to integrate with timekeeping and legacy endpoints to provide timestamp edit history + extensive React changes to match Figma diagrams
 - Refactor internal React payroll portal to new AWS Cognito pool using Kotlin/Spring Boot proxy endpoint across two legacy services and SplitIO to manage migration from legacy Cognito pool
 - Responsible for framework to deliver recommendations across the site, including:
