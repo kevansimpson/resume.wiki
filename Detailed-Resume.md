@@ -5,7 +5,7 @@
 - [FAQ](Frequently-Asked-Questions)
 
 ### Summary
-Veteran software engineer with extensive experience building enterprise applications, frameworks, and infrastructure. Developed in a myriad of languages and architectures with a demonstrated ability to pick up new ones on the fly. Articulate communicator with effective writing skills, presentation experience, and values kindness, empathy, and respect.
+Veteran software engineer who transforms complex technical challenges into scalable solutions that accelerate team velocity. Twenty years building enterprise applications across fintech, e-commerce, healthcare, and government—consistently delivering frameworks, tooling, and infrastructure that multiply engineering impact. Excel at rapidly mastering new technical environments and translating them into productive solutions.
 
 ### Work History
 <details>
@@ -13,10 +13,9 @@ Veteran software engineer with extensive experience building enterprise applicat
 
 * Dates: Jan. 2025 - present
 * Accomplishments:
-  * Develop trading platform focusing on trade execution, responsible for 28 Java microservices in GCP Kubernetes with Kafka and Terraform
-  * Create GCP Datastream for Asset Trading Configuration (ATC)
-  * Migrate services to new promotion framework + update Kubernetes manifests and rewrite Python deployment script
-
+  * Own end-to-end reliability for 30+ Java/Go microservices handling trade execution in GCP Kubernetes, expanding functionality and ensuring system stability as platform scales
+  * Reduced deployment overhead by migrating services to new promotion framework with REST API and rewriting Python scripts
+  * Created Claude Code slash command to simplify promotion of Terraform changes, reducing manual steps and deployment errors
 </details>
 
 <details>
