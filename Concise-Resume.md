@@ -7,7 +7,8 @@
 ## Work History
 | Title                                           | Company                 | Location      | Dates                 |
 |-------------------------------------------------|-------------------------|---------------|-----------------------|
-| Senior Software Engineer                        | Apex Fintech Solutions  | Portland, OR  | Jan. 2025 - present   |
+| Senior Backend Engineer                         | FIGS                    | Portland, OR  | Apr. 2026 - Dec. 2026  |
+| Senior Software Engineer                        | Apex Fintech Solutions  | Portland, OR  | Jan. 2025 - Apr. 2026  |
 | Software Development Engineer                   | BlueCrew                | Portland, OR  | Oct. 2023 - May 2024  |
 | MTS (Master Technical Skills) Software Engineer | eBay                    | Portland, OR  | May 2020 - May 2023   |
 | Full Stack Engineer                             | Azlo                    | Portland, OR  | Apr. 2019 - May 2020  |
@@ -24,25 +25,23 @@
 2. 2009-10 worked in Santa Clara, CA
 
 ## Recent Accomplishments
-- Migrate 20+ services to new promotion framework + update Kubernetes manifests and rewrite Python deployment script
-- Lead engineer on Timestamp Audit Trail, creating new Kotlin/Spring Boot endpoint to integrate with timekeeping and legacy endpoints to provide timestamp edit history + extensive React changes to match Figma diagrams
-- Refactor internal React payroll portal to new AWS Cognito pool using Kotlin/Spring Boot proxy endpoint across two legacy services and SplitIO to manage migration from legacy Cognito pool
+- Cut operational costs and hardened purchase order processing against failures by replacing six TrayIO workflows with a self-recovering, observable event-driven architecture
+- Pioneered local development with Tilt, replacing one-at-a-time testing in AWS by scaling from individual services to the company's first multi-service environment with dynamic dependency loading. WireMock-supported scenarios also laid the foundation for automated regression tests.
+
+## Most Significant Accomplishments
+Listed in chronological order from newest to oldest:
 - Responsible for framework to deliver recommendations across the site, including:
   - Two Kotlin/Spring Boot applications and nine Kotlin libraries across four Git repositories for maximum reuse
     - Marshmallow, a configuration-driven, orchestration application with approx. 80% feature parity and comparable latency to legacy application
     - Smores, providing composable configuration to both legacy and new Merch applications
   - Open source API for all aspects of recommendation orchestration: configuration resolution, listing hydration, algorithm analysis, post processing, tracking, and configuration-driven Dynamic Item Cards
-
-## Most Significant Accomplishments
-Listed in chronological order from newest to oldest:
-- The recommendation framework described above
 - Guide full reconfiguration and upgrade of ActiveMQ broker architecture, including network failover and load balancing, optimizing internal Camel routes, and mentoring SRE in expected broker behavior
 - Architected complete ESB product with zero message loss, asynchronous auditing and process tracking, and *nix script to automate configurable installation of the ESB, JDK, firewall rules, etc.
 - Technical Lead/Architect for XSLT Service Engine, a JBI component to deploy XSL stylesheets as web service endpoints, including stackable Java libraries to facilitate the building of JBI components
 - Lead on Demand Aggregation, an enterprise application to centralize procurement of perishable products, including integration with legacy mainframe systems, batch processes, and web services. (ROI: $10b / 6yrs)
 
 ## Languages
-- Java, Kotlin, Typescript/Node, Scala, Perl
+- Java, Kotlin, Typescript/Node, Golang, Scala, Perl
 
 ## Education
 - B.S. Cognitive Science, Specialization in Computing, UCLA
