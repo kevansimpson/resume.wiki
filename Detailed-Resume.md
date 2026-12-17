@@ -185,7 +185,7 @@ Veteran software engineer who transforms complex technical challenges into scala
   * Web services + applications
   * Rich Client
 * Infrastructure:
-  * AWS [EC2, Lambda, S3, CDK, Cognito, API Gateway]
+  * AWS [SQS+SNS, EKS, EC2, Lambda, S3, CDK, Cognito, API Gateway]
   * Kubernetes
   * Terraform
   * GCP [CloudSQL, IAM, Datastream]
