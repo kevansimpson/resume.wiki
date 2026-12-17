@@ -6,7 +6,7 @@ Depending on how much reading you're interested in, I've prepared several versio
 - [One Page Resume](Concise-Resume)
 - [Detailed Resume](Detailed-Resume)
 - [PDF Full Resume](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.pdf)
-- [HTML Full Resume](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.html)
+- [HTML Full Resume](https://kevansimpson.github.io/resume/Kevan_Simpson_Resume.html)
 
 ### For Fun
 [Advent of Code](https://github.com/kevansimpson/resume/wiki/Advent-of-Code)
