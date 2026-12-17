@@ -5,8 +5,8 @@ Welcome to my resume wiki! It's a deep dive into my professional experience to a
 Depending on how much reading you're interested in, I've prepared several versions of my resume.
 - [One Page Resume](Concise-Resume)
 - [Detailed Resume](Detailed-Resume)
-- [PDF Full Resume](https://github.com/kevansimpson/resume/blob/main/Kevan%20Simpson%20-%20Resume.pdf)
-- [HTML Full Resume](https://github.com/kevansimpson/resume/blob/main/Kevan%20Simpson%20-%20Resume.html)
+- [PDF Full Resume](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.pdf)
+- [HTML Full Resume](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.html)
 
 ### For Fun
 [Advent of Code](https://github.com/kevansimpson/resume/wiki/Advent-of-Code)
