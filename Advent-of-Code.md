@@ -211,3 +211,5 @@ The following three years, I only implemented solutions in one language, with on
 | 2017 | Java (Ruby) | [[https://github.com/kevansimpson/advent-of-code/tree/main/src/main/java/org/base/advent/code2017]]  |
 | 2020 | Scala       | [[https://github.com/kevansimpson/advent-of-scala/tree/main/src/main/scala/org/base/advent/_2020]]   |
 | 2021 | Kotlin      | [[https://github.com/kevansimpson/advent-of-kotlin/tree/main/src/main/kotlin/org/base/advent/k2021]] |
+| 2025 | Java        | [[https://github.com/kevansimpson/advent-of-code/tree/main/src/main/java/org/base/advent/code2025]]  |
+| 2026 | Java        | [[https://github.com/kevansimpson/advent-of-code/tree/main/src/main/java/org/base/advent/code2026]]  |
