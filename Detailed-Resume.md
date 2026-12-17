@@ -9,9 +9,19 @@ Veteran software engineer who transforms complex technical challenges into scala
 
 ### Work History
 <details>
+  <summary>Senior Backend Engineer @ <a href="https://wearfigs.com/">FIGS</a></summary>
+* Dates: Apr. 2026 - Dec. 2026
+* Accomplishments:
+  * Cut operational costs and hardened purchase order processing against failures by replacing six TrayIO workflows with a self-recovering, observable event-driven architecture
+  * Pioneered local development with Tilt, replacing one-at-a-time testing in AWS by scaling from individual services to the company's first multi-service environment with dynamic dependency loading. WireMock-supported scenarios also laid the foundation for automated regression tests.
+  * Captured previously missed revenue and strengthened production reliability by resolving long-standing issues and closing monitoring gaps
+  * Expanded customer personalization options by delivering features such as multiple embroideries per item
+</details>
+
+<details>
   <summary>Senior Software Engineer @ <a href="https://apexfintechsolutions.com/">Apex Fintech Solutions</a></summary>
 
-* Dates: Jan. 2025 - present
+* Dates: Jan. 2025 - Apr. 2026
 * Accomplishments:
   * Own end-to-end reliability for 30+ Java/Go microservices handling trade execution in GCP Kubernetes, expanding functionality and ensuring system stability as platform scales
   * Reduced deployment overhead by migrating services to new promotion framework with REST API and rewriting Python scripts
